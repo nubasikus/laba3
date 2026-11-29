@@ -9,7 +9,7 @@ requirements.txt     — используемые библиотеки.
 dataset/             — исходные данные: clean/ (30 WAV), noisy/airport/
                        0dB, 5dB, 10dB, 15dB (по 30 WAV), download_manifest.csv.
 
-results/Отчёт_ЛР3_Вариант6.docx / .pdf — отчёт.
+results/Отчёт_ЛР3_Вариант6.docx — отчёт.
 results/files_150.csv       — параметры всех 150 WAV.
 results/snr_all_120.csv     — SNR и уровень помехи для всех 120 пар.
 results/frequency_bands.csv — доли энергии помехи и речи по полосам частот.
