@@ -3,7 +3,6 @@
 СОСТАВ
 lab3.py              — код работы: проверка 150 WAV, графики, измерения,
                        режекторный фильтр, обработка 12 записей, SNR.
-build_report.py      — сборка отчёта DOCX/PDF по результатам lab3.py.
 download_dataset.py  — загрузчик данных из задания (не авторский код).
 requirements.txt     — используемые библиотеки.
 dataset/             — исходные данные: clean/ (30 WAV), noisy/airport/
@@ -23,6 +22,5 @@ results/figures/            — рисунки отчёта.
 ЗАПУСК (Python 3.11+)
 1. python -m pip install -r requirements.txt
 2. python lab3.py           — пересчитывает всё в results/
-3. python build_report.py   — собирает отчёт (PDF — при установленном LibreOffice)
 
 Данные уже включены. Скачать заново: python download_dataset.py
